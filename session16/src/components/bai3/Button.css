@@ -1,0 +1,20 @@
+.btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin: 5px;
+}
+
+/* Các loại button */
+.primary { background: #0d6efd; color: #fff; }
+.secondary { background: #6c757d; color: #fff; }
+.success { background: #198754; color: #fff; }
+.warning { background: #ffc107; color: #000; }
+.danger { background: #dc3545; color: #fff; }
+.info { background: #0dcaf0; color: #000; }
+.light { background: #f8f9fa; color: #000; border: 1px solid #dee2e6; }
+.dark { background: #212529; color: #fff; }
+.link { background: none; border: none; color: #0d6efd; text-decoration: underline; padding: 0; }
